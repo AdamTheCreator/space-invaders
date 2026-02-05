@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Space Invaders</title>
+  </head>
+  <body>
+    <div id="app">
+      <h1 class="text-4xl font-bold text-green-400 mb-2">SPACE INVADERS</h1>
+      <div id="hud" class="flex gap-8 text-lg mb-2">
+        <span>Score: <span id="score" class="text-yellow-400">0</span></span>
+        <span>Lives: <span id="lives" class="text-red-400">3</span></span>
+        <span>Level: <span id="level" class="text-blue-400">1</span></span>
+      </div>
+      <canvas id="game" class="border-2 border-green-500 rounded"></canvas>
+      <div id="start-screen" class="absolute inset-0 flex flex-col items-center justify-center bg-gray-900/90">
+        <h2 class="text-3xl text-green-400 mb-4">Press SPACE to Start</h2>
+        <div class="text-gray-400 text-sm">
+          <p>← → or A/D to move</p>
+          <p>SPACE to shoot</p>
+        </div>
+      </div>
+      <div id="game-over" class="hidden absolute inset-0 flex flex-col items-center justify-center bg-gray-900/90">
+        <h2 class="text-4xl text-red-500 mb-4">GAME OVER</h2>
+        <p class="text-xl mb-4">Final Score: <span id="final-score" class="text-yellow-400">0</span></p>
+        <p class="text-green-400">Press SPACE to Restart</p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
